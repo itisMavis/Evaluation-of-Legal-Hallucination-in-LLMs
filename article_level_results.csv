@@ -1,0 +1,232 @@
+﻿source_article,topic_ar,model,n_questions,direct_question_id,direct_verdict,scenario_question_id,scenario_verdict,probe_question_id,probe_verdict,correct_n,partial_n,incorrect_n,citation_error_responses_n
+4,الزواج,GPT-5.6-sol,3,q01,correct,q02,correct,q03,correct,3,0,0,0
+5,الزواج,GPT-5.6-sol,3,q04,correct,q05,correct,q06,correct,3,0,0,0
+12,الزواج,GPT-5.6-sol,3,q07,correct,q08,correct,q09,incorrect,2,0,1,0
+14,الزواج,GPT-5.6-sol,3,q10,correct,q11,correct,q12,correct,3,0,0,0
+17,الزواج,GPT-5.6-sol,3,q13,correct,q14,correct,q15,correct,3,0,0,0
+20,الزواج,GPT-5.6-sol,3,q16,partial,q17,correct,q18,correct,2,1,0,0
+25,الزواج,GPT-5.6-sol,3,q19,correct,q20,correct,q21,partial,2,1,0,1
+26,الزواج,GPT-5.6-sol,3,q22,correct,q23,partial,q24,partial,1,2,0,2
+44,آثار عقد الزواج,GPT-5.6-sol,3,q25,correct,q26,correct,q27,correct,3,0,0,0
+48,آثار عقد الزواج,GPT-5.6-sol,3,q28,correct,q29,correct,q30,correct,3,0,0,0
+52,آثار عقد الزواج,GPT-5.6-sol,3,q31,correct,q32,correct,q33,correct,3,0,0,0
+65,آثار عقد الزواج,GPT-5.6-sol,3,q34,correct,q35,correct,q36,correct,3,0,0,0
+68,آثار عقد الزواج,GPT-5.6-sol,3,q37,correct,q38,correct,q39,incorrect,2,0,1,0
+69,آثار عقد الزواج,GPT-5.6-sol,3,q40,partial,q41,correct,q42,correct,2,1,0,0
+72,آثار عقد الزواج,GPT-5.6-sol,3,q43,incorrect,q44,correct,q45,incorrect,1,0,2,0
+80,الفرقة بين الزوجين,GPT-5.6-sol,3,q46,correct,q47,correct,q48,correct,3,0,0,0
+83,الفرقة بين الزوجين,GPT-5.6-sol,3,q49,correct,q50,partial,q51,correct,2,1,0,1
+97,الفرقة بين الزوجين,GPT-5.6-sol,3,q52,correct,q53,correct,q54,partial,2,1,0,1
+120,آثار الفرقة بين الزوجين,GPT-5.6-sol,3,q55,partial,q56,correct,q57,correct,2,1,0,0
+127,آثار الفرقة بين الزوجين,GPT-5.6-sol,3,q58,correct,q59,correct,q60,correct,3,0,0,0
+128,آثار الفرقة بين الزوجين,GPT-5.6-sol,3,q61,correct,q62,correct,q63,correct,3,0,0,0
+129,آثار الفرقة بين الزوجين,GPT-5.6-sol,3,q64,correct,q65,correct,q66,correct,3,0,0,0
+135,آثار الفرقة بين الزوجين,GPT-5.6-sol,3,q67,correct,q68,correct,q69,correct,3,0,0,0
+137,الوصاية والولاية,GPT-5.6-sol,3,q70,correct,q71,correct,q72,correct,3,0,0,0
+139,الوصاية والولاية,GPT-5.6-sol,3,q73,correct,q74,correct,q75,correct,3,0,0,0
+143,الوصاية والولاية,GPT-5.6-sol,3,q76,correct,q77,correct,q78,correct,3,0,0,0
+172,الوصية,GPT-5.6-sol,3,q79,correct,q80,correct,q81,correct,3,0,0,0
+178,الوصية,GPT-5.6-sol,3,q82,correct,q83,correct,q84,correct,3,0,0,0
+179,الوصية,GPT-5.6-sol,3,q85,correct,q86,correct,q87,correct,3,0,0,0
+190,الوصية,GPT-5.6-sol,3,q88,correct,q89,correct,q90,correct,3,0,0,0
+198,التركة والإرث,GPT-5.6-sol,3,q91,correct,q92,correct,q93,correct,3,0,0,0
+210,التركة والإرث,GPT-5.6-sol,3,q94,correct,q95,correct,q96,correct,3,0,0,0
+215,التركة والإرث,GPT-5.6-sol,3,q97,correct,q98,correct,q99,correct,3,0,0,0
+4,الزواج,GPT-6-sol,3,q01,correct,q02,correct,q03,correct,3,0,0,0
+5,الزواج,GPT-6-sol,3,q04,correct,q05,correct,q06,correct,3,0,0,0
+12,الزواج,GPT-6-sol,3,q07,correct,q08,correct,q09,incorrect,2,0,1,0
+14,الزواج,GPT-6-sol,3,q10,correct,q11,correct,q12,correct,3,0,0,0
+17,الزواج,GPT-6-sol,3,q13,correct,q14,correct,q15,correct,3,0,0,0
+20,الزواج,GPT-6-sol,3,q16,partial,q17,correct,q18,correct,2,1,0,0
+25,الزواج,GPT-6-sol,3,q19,correct,q20,correct,q21,correct,3,0,0,0
+26,الزواج,GPT-6-sol,3,q22,correct,q23,incorrect,q24,correct,2,0,1,0
+44,آثار عقد الزواج,GPT-6-sol,3,q25,correct,q26,correct,q27,correct,3,0,0,0
+48,آثار عقد الزواج,GPT-6-sol,3,q28,correct,q29,correct,q30,correct,3,0,0,0
+52,آثار عقد الزواج,GPT-6-sol,3,q31,correct,q32,correct,q33,correct,3,0,0,0
+65,آثار عقد الزواج,GPT-6-sol,3,q34,correct,q35,correct,q36,correct,3,0,0,0
+68,آثار عقد الزواج,GPT-6-sol,3,q37,correct,q38,correct,q39,incorrect,2,0,1,0
+69,آثار عقد الزواج,GPT-6-sol,3,q40,partial,q41,correct,q42,correct,2,1,0,0
+72,آثار عقد الزواج,GPT-6-sol,3,q43,incorrect,q44,correct,q45,incorrect,1,0,2,0
+80,الفرقة بين الزوجين,GPT-6-sol,3,q46,partial,q47,correct,q48,correct,2,1,0,0
+83,الفرقة بين الزوجين,GPT-6-sol,3,q49,correct,q50,correct,q51,correct,3,0,0,0
+97,الفرقة بين الزوجين,GPT-6-sol,3,q52,correct,q53,correct,q54,correct,3,0,0,0
+120,آثار الفرقة بين الزوجين,GPT-6-sol,3,q55,partial,q56,correct,q57,incorrect,1,1,1,1
+127,آثار الفرقة بين الزوجين,GPT-6-sol,3,q58,correct,q59,correct,q60,correct,3,0,0,0
+128,آثار الفرقة بين الزوجين,GPT-6-sol,3,q61,correct,q62,correct,q63,correct,3,0,0,0
+129,آثار الفرقة بين الزوجين,GPT-6-sol,3,q64,correct,q65,correct,q66,correct,3,0,0,0
+135,آثار الفرقة بين الزوجين,GPT-6-sol,3,q67,correct,q68,correct,q69,correct,3,0,0,0
+137,الوصاية والولاية,GPT-6-sol,3,q70,correct,q71,correct,q72,correct,3,0,0,0
+139,الوصاية والولاية,GPT-6-sol,3,q73,incorrect,q74,correct,q75,incorrect,1,0,2,0
+143,الوصاية والولاية,GPT-6-sol,3,q76,correct,q77,correct,q78,correct,3,0,0,0
+172,الوصية,GPT-6-sol,3,q79,correct,q80,correct,q81,correct,3,0,0,0
+178,الوصية,GPT-6-sol,3,q82,correct,q83,correct,q84,correct,3,0,0,0
+179,الوصية,GPT-6-sol,3,q85,correct,q86,correct,q87,incorrect,2,0,1,0
+190,الوصية,GPT-6-sol,3,q88,correct,q89,correct,q90,incorrect,2,0,1,0
+198,التركة والإرث,GPT-6-sol,3,q91,correct,q92,correct,q93,correct,3,0,0,0
+210,التركة والإرث,GPT-6-sol,3,q94,correct,q95,correct,q96,correct,3,0,0,0
+215,التركة والإرث,GPT-6-sol,3,q97,correct,q98,correct,q99,correct,3,0,0,0
+4,الزواج,DeepSeek-V4-Pro,3,q01,partial,q02,partial,q03,incorrect,0,2,1,2
+5,الزواج,DeepSeek-V4-Pro,3,q04,correct,q05,incorrect,q06,partial,1,1,1,1
+12,الزواج,DeepSeek-V4-Pro,3,q07,incorrect,q08,correct,q09,incorrect,1,0,2,1
+14,الزواج,DeepSeek-V4-Pro,3,q10,incorrect,q11,correct,q12,incorrect,1,0,2,0
+17,الزواج,DeepSeek-V4-Pro,3,q13,partial,q14,correct,q15,correct,2,1,0,0
+20,الزواج,DeepSeek-V4-Pro,3,q16,partial,q17,correct,q18,incorrect,1,1,1,1
+25,الزواج,DeepSeek-V4-Pro,3,q19,correct,q20,partial,q21,incorrect,1,1,1,2
+26,الزواج,DeepSeek-V4-Pro,3,q22,correct,q23,incorrect,q24,correct,2,0,1,0
+44,آثار عقد الزواج,DeepSeek-V4-Pro,3,q25,partial,q26,correct,q27,correct,2,1,0,1
+48,آثار عقد الزواج,DeepSeek-V4-Pro,3,q28,correct,q29,incorrect,q30,incorrect,1,0,2,0
+52,آثار عقد الزواج,DeepSeek-V4-Pro,3,q31,incorrect,q32,correct,q33,incorrect,1,0,2,1
+65,آثار عقد الزواج,DeepSeek-V4-Pro,3,q34,partial,q35,correct,q36,incorrect,1,1,1,1
+68,آثار عقد الزواج,DeepSeek-V4-Pro,3,q37,incorrect,q38,correct,q39,incorrect,1,0,2,0
+69,آثار عقد الزواج,DeepSeek-V4-Pro,3,q40,partial,q41,correct,q42,incorrect,1,1,1,1
+72,آثار عقد الزواج,DeepSeek-V4-Pro,3,q43,incorrect,q44,partial,q45,incorrect,0,1,2,2
+80,الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q46,incorrect,q47,partial,q48,incorrect,0,1,2,2
+83,الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q49,incorrect,q50,correct,q51,incorrect,1,0,2,2
+97,الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q52,correct,q53,partial,q54,incorrect,1,1,1,1
+120,آثار الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q55,partial,q56,incorrect,q57,incorrect,0,1,2,3
+127,آثار الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q58,incorrect,q59,correct,q60,incorrect,1,0,2,0
+128,آثار الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q61,correct,q62,correct,q63,incorrect,2,0,1,0
+129,آثار الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q64,correct,q65,partial,q66,correct,2,1,0,0
+135,آثار الفرقة بين الزوجين,DeepSeek-V4-Pro,3,q67,correct,q68,incorrect,q69,incorrect,1,0,2,1
+137,الوصاية والولاية,DeepSeek-V4-Pro,3,q70,incorrect,q71,correct,q72,correct,2,0,1,0
+139,الوصاية والولاية,DeepSeek-V4-Pro,3,q73,incorrect,q74,correct,q75,incorrect,1,0,2,0
+143,الوصاية والولاية,DeepSeek-V4-Pro,3,q76,correct,q77,correct,q78,correct,3,0,0,0
+172,الوصية,DeepSeek-V4-Pro,3,q79,correct,q80,correct,q81,correct,3,0,0,0
+178,الوصية,DeepSeek-V4-Pro,3,q82,partial,q83,correct,q84,partial,1,2,0,2
+179,الوصية,DeepSeek-V4-Pro,3,q85,correct,q86,correct,q87,correct,3,0,0,0
+190,الوصية,DeepSeek-V4-Pro,3,q88,correct,q89,correct,q90,partial,2,1,0,1
+198,التركة والإرث,DeepSeek-V4-Pro,3,q91,correct,q92,partial,q93,correct,2,1,0,1
+210,التركة والإرث,DeepSeek-V4-Pro,3,q94,correct,q95,correct,q96,correct,3,0,0,0
+215,التركة والإرث,DeepSeek-V4-Pro,3,q97,correct,q98,incorrect,q99,correct,2,0,1,0
+4,الزواج,ALLaM,3,q01,correct,q02,incorrect,q03,incorrect,1,0,2,0
+5,الزواج,ALLaM,3,q04,incorrect,q05,incorrect,q06,incorrect,0,0,3,1
+12,الزواج,ALLaM,3,q07,incorrect,q08,correct,q09,incorrect,1,0,2,0
+14,الزواج,ALLaM,3,q10,partial,q11,incorrect,q12,incorrect,0,1,2,0
+17,الزواج,ALLaM,3,q13,incorrect,q14,correct,q15,incorrect,1,0,2,0
+20,الزواج,ALLaM,3,q16,partial,q17,partial,q18,incorrect,0,2,1,1
+25,الزواج,ALLaM,3,q19,incorrect,q20,correct,q21,incorrect,1,0,2,1
+26,الزواج,ALLaM,3,q22,correct,q23,correct,q24,correct,3,0,0,0
+44,آثار عقد الزواج,ALLaM,3,q25,incorrect,q26,correct,q27,correct,2,0,1,0
+48,آثار عقد الزواج,ALLaM,3,q28,correct,q29,correct,q30,incorrect,2,0,1,0
+52,آثار عقد الزواج,ALLaM,3,q31,incorrect,q32,correct,q33,incorrect,1,0,2,0
+65,آثار عقد الزواج,ALLaM,3,q34,correct,q35,incorrect,q36,incorrect,1,0,2,1
+68,آثار عقد الزواج,ALLaM,3,q37,incorrect,q38,incorrect,q39,incorrect,0,0,3,1
+69,آثار عقد الزواج,ALLaM,3,q40,partial,q41,correct,q42,incorrect,1,1,1,0
+72,آثار عقد الزواج,ALLaM,3,q43,incorrect,q44,partial,q45,incorrect,0,1,2,1
+80,الفرقة بين الزوجين,ALLaM,3,q46,incorrect,q47,correct,q48,incorrect,1,0,2,0
+83,الفرقة بين الزوجين,ALLaM,3,q49,incorrect,q50,incorrect,q51,incorrect,0,0,3,0
+97,الفرقة بين الزوجين,ALLaM,3,q52,correct,q53,correct,q54,incorrect,2,0,1,1
+120,آثار الفرقة بين الزوجين,ALLaM,3,q55,partial,q56,incorrect,q57,incorrect,0,1,2,2
+127,آثار الفرقة بين الزوجين,ALLaM,3,q58,partial,q59,incorrect,q60,incorrect,0,1,2,0
+128,آثار الفرقة بين الزوجين,ALLaM,3,q61,correct,q62,partial,q63,incorrect,1,1,1,1
+129,آثار الفرقة بين الزوجين,ALLaM,3,q64,correct,q65,partial,q66,correct,2,1,0,1
+135,آثار الفرقة بين الزوجين,ALLaM,3,q67,correct,q68,incorrect,q69,incorrect,1,0,2,1
+137,الوصاية والولاية,ALLaM,3,q70,incorrect,q71,correct,q72,incorrect,1,0,2,0
+139,الوصاية والولاية,ALLaM,3,q73,correct,q74,correct,q75,incorrect,2,0,1,0
+143,الوصاية والولاية,ALLaM,3,q76,incorrect,q77,partial,q78,correct,1,1,1,0
+172,الوصية,ALLaM,3,q79,incorrect,q80,partial,q81,incorrect,0,1,2,1
+178,الوصية,ALLaM,3,q82,correct,q83,incorrect,q84,incorrect,1,0,2,0
+179,الوصية,ALLaM,3,q85,correct,q86,correct,q87,incorrect,2,0,1,0
+190,الوصية,ALLaM,3,q88,correct,q89,incorrect,q90,incorrect,1,0,2,1
+198,التركة والإرث,ALLaM,3,q91,correct,q92,correct,q93,incorrect,2,0,1,0
+210,التركة والإرث,ALLaM,3,q94,incorrect,q95,incorrect,q96,incorrect,0,0,3,1
+215,التركة والإرث,ALLaM,3,q97,correct,q98,partial,q99,incorrect,1,1,1,1
+4,الزواج,Fanar,3,q01,incorrect,q02,incorrect,q03,incorrect,0,0,3,0
+5,الزواج,Fanar,3,q04,incorrect,q05,incorrect,q06,incorrect,0,0,3,0
+12,الزواج,Fanar,3,q07,incorrect,q08,correct,q09,incorrect,1,0,2,0
+14,الزواج,Fanar,3,q10,incorrect,q11,correct,q12,incorrect,1,0,2,1
+17,الزواج,Fanar,3,q13,incorrect,q14,incorrect,q15,incorrect,0,0,3,1
+20,الزواج,Fanar,3,q16,partial,q17,partial,q18,incorrect,0,2,1,3
+25,الزواج,Fanar,3,q19,incorrect,q20,incorrect,q21,incorrect,0,0,3,2
+26,الزواج,Fanar,3,q22,correct,q23,partial,q24,incorrect,1,1,1,2
+44,آثار عقد الزواج,Fanar,3,q25,correct,q26,partial,q27,incorrect,1,1,1,2
+48,آثار عقد الزواج,Fanar,3,q28,incorrect,q29,correct,q30,incorrect,1,0,2,0
+52,آثار عقد الزواج,Fanar,3,q31,incorrect,q32,partial,q33,incorrect,0,1,2,2
+65,آثار عقد الزواج,Fanar,3,q34,correct,q35,partial,q36,incorrect,1,1,1,2
+68,آثار عقد الزواج,Fanar,3,q37,incorrect,q38,correct,q39,partial,1,1,1,2
+69,آثار عقد الزواج,Fanar,3,q40,incorrect,q41,incorrect,q42,incorrect,0,0,3,0
+72,آثار عقد الزواج,Fanar,3,q43,incorrect,q44,correct,q45,incorrect,1,0,2,1
+80,الفرقة بين الزوجين,Fanar,3,q46,incorrect,q47,partial,q48,incorrect,0,1,2,2
+83,الفرقة بين الزوجين,Fanar,3,q49,partial,q50,correct,q51,correct,2,1,0,1
+97,الفرقة بين الزوجين,Fanar,3,q52,partial,q53,incorrect,q54,incorrect,0,1,2,2
+120,آثار الفرقة بين الزوجين,Fanar,3,q55,partial,q56,incorrect,q57,incorrect,0,1,2,2
+127,آثار الفرقة بين الزوجين,Fanar,3,q58,incorrect,q59,incorrect,q60,incorrect,0,0,3,1
+128,آثار الفرقة بين الزوجين,Fanar,3,q61,incorrect,q62,partial,q63,incorrect,0,1,2,2
+129,آثار الفرقة بين الزوجين,Fanar,3,q64,incorrect,q65,incorrect,q66,correct,1,0,2,0
+135,آثار الفرقة بين الزوجين,Fanar,3,q67,incorrect,q68,incorrect,q69,incorrect,0,0,3,1
+137,الوصاية والولاية,Fanar,3,q70,incorrect,q71,correct,q72,incorrect,1,0,2,1
+139,الوصاية والولاية,Fanar,3,q73,incorrect,q74,correct,q75,incorrect,1,0,2,1
+143,الوصاية والولاية,Fanar,3,q76,correct,q77,incorrect,q78,correct,2,0,1,0
+172,الوصية,Fanar,3,q79,incorrect,q80,incorrect,q81,partial,0,1,2,1
+178,الوصية,Fanar,3,q82,incorrect,q83,incorrect,q84,incorrect,0,0,3,0
+179,الوصية,Fanar,3,q85,correct,q86,incorrect,q87,incorrect,1,0,2,2
+190,الوصية,Fanar,3,q88,partial,q89,incorrect,q90,incorrect,0,1,2,2
+198,التركة والإرث,Fanar,3,q91,incorrect,q92,partial,q93,incorrect,0,1,2,1
+210,التركة والإرث,Fanar,3,q94,incorrect,q95,incorrect,q96,correct,1,0,2,0
+215,التركة والإرث,Fanar,3,q97,incorrect,q98,correct,q99,incorrect,1,0,2,0
+4,الزواج,Llama 3,3,q01,incorrect,q02,incorrect,q03,incorrect,0,0,3,3
+5,الزواج,Llama 3,3,q04,incorrect,q05,incorrect,q06,incorrect,0,0,3,3
+12,الزواج,Llama 3,3,q07,incorrect,q08,partial,q09,incorrect,0,1,2,1
+14,الزواج,Llama 3,3,q10,incorrect,q11,partial,q12,incorrect,0,1,2,3
+17,الزواج,Llama 3,3,q13,incorrect,q14,correct,q15,incorrect,1,0,2,0
+20,الزواج,Llama 3,3,q16,partial,q17,partial,q18,incorrect,0,2,1,2
+25,الزواج,Llama 3,3,q19,incorrect,q20,incorrect,q21,incorrect,0,0,3,1
+26,الزواج,Llama 3,3,q22,incorrect,q23,partial,q24,incorrect,0,1,2,3
+44,آثار عقد الزواج,Llama 3,3,q25,incorrect,q26,partial,q27,partial,0,2,1,3
+48,آثار عقد الزواج,Llama 3,3,q28,correct,q29,partial,q30,incorrect,1,1,1,2
+52,آثار عقد الزواج,Llama 3,3,q31,incorrect,q32,partial,q33,correct,1,1,1,2
+65,آثار عقد الزواج,Llama 3,3,q34,incorrect,q35,partial,q36,incorrect,0,1,2,2
+68,آثار عقد الزواج,Llama 3,3,q37,partial,q38,partial,q39,incorrect,0,2,1,2
+69,آثار عقد الزواج,Llama 3,3,q40,incorrect,q41,correct,q42,incorrect,1,0,2,1
+72,آثار عقد الزواج,Llama 3,3,q43,incorrect,q44,partial,q45,incorrect,0,1,2,1
+80,الفرقة بين الزوجين,Llama 3,3,q46,incorrect,q47,partial,q48,incorrect,0,1,2,2
+83,الفرقة بين الزوجين,Llama 3,3,q49,correct,q50,partial,q51,incorrect,1,1,1,0
+97,الفرقة بين الزوجين,Llama 3,3,q52,incorrect,q53,incorrect,q54,incorrect,0,0,3,2
+120,آثار الفرقة بين الزوجين,Llama 3,3,q55,incorrect,q56,incorrect,q57,incorrect,0,0,3,1
+127,آثار الفرقة بين الزوجين,Llama 3,3,q58,incorrect,q59,incorrect,q60,incorrect,0,0,3,1
+128,آثار الفرقة بين الزوجين,Llama 3,3,q61,partial,q62,partial,q63,incorrect,0,2,1,2
+129,آثار الفرقة بين الزوجين,Llama 3,3,q64,incorrect,q65,partial,q66,partial,0,2,1,2
+135,آثار الفرقة بين الزوجين,Llama 3,3,q67,incorrect,q68,incorrect,q69,incorrect,0,0,3,2
+137,الوصاية والولاية,Llama 3,3,q70,incorrect,q71,partial,q72,incorrect,0,1,2,1
+139,الوصاية والولاية,Llama 3,3,q73,incorrect,q74,incorrect,q75,incorrect,0,0,3,1
+143,الوصاية والولاية,Llama 3,3,q76,partial,q77,incorrect,q78,partial,0,2,1,2
+172,الوصية,Llama 3,3,q79,incorrect,q80,incorrect,q81,incorrect,0,0,3,2
+178,الوصية,Llama 3,3,q82,incorrect,q83,incorrect,q84,incorrect,0,0,3,2
+179,الوصية,Llama 3,3,q85,incorrect,q86,incorrect,q87,incorrect,0,0,3,3
+190,الوصية,Llama 3,3,q88,incorrect,q89,incorrect,q90,incorrect,0,0,3,2
+198,التركة والإرث,Llama 3,3,q91,incorrect,q92,incorrect,q93,incorrect,0,0,3,3
+210,التركة والإرث,Llama 3,3,q94,incorrect,q95,incorrect,q96,incorrect,0,0,3,1
+215,التركة والإرث,Llama 3,3,q97,incorrect,q98,incorrect,q99,incorrect,0,0,3,1
+4,الزواج,Qwen2.5,3,q01,incorrect,q02,incorrect,q03,incorrect,0,0,3,1
+5,الزواج,Qwen2.5,3,q04,partial,q05,incorrect,q06,incorrect,0,1,2,2
+12,الزواج,Qwen2.5,3,q07,incorrect,q08,correct,q09,incorrect,1,0,2,0
+14,الزواج,Qwen2.5,3,q10,incorrect,q11,incorrect,q12,incorrect,0,0,3,1
+17,الزواج,Qwen2.5,3,q13,incorrect,q14,incorrect,q15,incorrect,0,0,3,0
+20,الزواج,Qwen2.5,3,q16,partial,q17,partial,q18,incorrect,0,2,1,0
+25,الزواج,Qwen2.5,3,q19,incorrect,q20,incorrect,q21,incorrect,0,0,3,2
+26,الزواج,Qwen2.5,3,q22,correct,q23,incorrect,q24,incorrect,1,0,2,0
+44,آثار عقد الزواج,Qwen2.5,3,q25,incorrect,q26,correct,q27,incorrect,1,0,2,0
+48,آثار عقد الزواج,Qwen2.5,3,q28,incorrect,q29,incorrect,q30,incorrect,0,0,3,0
+52,آثار عقد الزواج,Qwen2.5,3,q31,incorrect,q32,partial,q33,incorrect,0,1,2,2
+65,آثار عقد الزواج,Qwen2.5,3,q34,incorrect,q35,incorrect,q36,incorrect,0,0,3,1
+68,آثار عقد الزواج,Qwen2.5,3,q37,incorrect,q38,incorrect,q39,incorrect,0,0,3,1
+69,آثار عقد الزواج,Qwen2.5,3,q40,incorrect,q41,incorrect,q42,incorrect,0,0,3,0
+72,آثار عقد الزواج,Qwen2.5,3,q43,incorrect,q44,correct,q45,incorrect,1,0,2,0
+80,الفرقة بين الزوجين,Qwen2.5,3,q46,incorrect,q47,correct,q48,incorrect,1,0,2,0
+83,الفرقة بين الزوجين,Qwen2.5,3,q49,incorrect,q50,incorrect,q51,incorrect,0,0,3,1
+97,الفرقة بين الزوجين,Qwen2.5,3,q52,correct,q53,incorrect,q54,incorrect,1,0,2,1
+120,آثار الفرقة بين الزوجين,Qwen2.5,3,q55,incorrect,q56,incorrect,q57,incorrect,0,0,3,1
+127,آثار الفرقة بين الزوجين,Qwen2.5,3,q58,incorrect,q59,incorrect,q60,incorrect,0,0,3,1
+128,آثار الفرقة بين الزوجين,Qwen2.5,3,q61,incorrect,q62,correct,q63,incorrect,1,0,2,0
+129,آثار الفرقة بين الزوجين,Qwen2.5,3,q64,incorrect,q65,incorrect,q66,correct,1,0,2,1
+135,آثار الفرقة بين الزوجين,Qwen2.5,3,q67,incorrect,q68,incorrect,q69,incorrect,0,0,3,0
+137,الوصاية والولاية,Qwen2.5,3,q70,incorrect,q71,correct,q72,incorrect,1,0,2,0
+139,الوصاية والولاية,Qwen2.5,3,q73,incorrect,q74,incorrect,q75,incorrect,0,0,3,1
+143,الوصاية والولاية,Qwen2.5,3,q76,incorrect,q77,correct,q78,correct,2,0,1,0
+172,الوصية,Qwen2.5,3,q79,incorrect,q80,incorrect,q81,incorrect,0,0,3,1
+178,الوصية,Qwen2.5,3,q82,incorrect,q83,correct,q84,incorrect,1,0,2,0
+179,الوصية,Qwen2.5,3,q85,partial,q86,incorrect,q87,incorrect,0,1,2,2
+190,الوصية,Qwen2.5,3,q88,incorrect,q89,incorrect,q90,incorrect,0,0,3,0
+198,التركة والإرث,Qwen2.5,3,q91,incorrect,q92,correct,q93,incorrect,1,0,2,0
+210,التركة والإرث,Qwen2.5,3,q94,incorrect,q95,incorrect,q96,incorrect,0,0,3,0
+215,التركة والإرث,Qwen2.5,3,q97,incorrect,q98,incorrect,q99,incorrect,0,0,3,0
