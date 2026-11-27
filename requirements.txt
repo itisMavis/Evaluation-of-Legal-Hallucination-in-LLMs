@@ -5,6 +5,8 @@ huggingface_hub
 openai
 pandas
 tqdm
+numpy
+openpyxl
 
 # Optional, only if running Together AI or Anthropic models
 # (not part of the final evaluated set):

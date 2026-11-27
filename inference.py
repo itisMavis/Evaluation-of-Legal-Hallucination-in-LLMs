@@ -11,7 +11,7 @@ TOGETHER_API_KEY = ""     # <- paste your Together key
 ANTHROPIC_API_KEY = ""    # <- only needed for a claude: model
 DEEPSEEK_API_KEY = ""     # <- paste your DeepSeek key
 
-# ---- Decoding config (locked, identical across every model) ----
+# ---- Decoding config ----
 TEMPERATURE = 0.0          # greedy / deterministic -> reproducible
 MAX_TOKENS = 512           # non-reasoning: full legal answer + citation (sized to our gold answers)
 REASONING_MAX_TOKENS = 16000  # reasoning models need room for hidden chain-of-thought
